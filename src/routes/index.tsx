@@ -3,6 +3,7 @@ import { motion, useSpring, useTransform, useScroll, AnimatePresence } from "fra
 import { useState } from "react";
 import sandaliAsset from "@/assets/sandali.png.asset.json";
 import introVideoAsset from "@/assets/sandali-intro.mp4.asset.json";
+import cvAsset from "@/assets/sandali-cv.pdf.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -171,18 +172,20 @@ function Hero() {
           <CTA href="#why" primary>Why interview me</CTA>
           <CTA href="#projects">See projects</CTA>
           <CTA href={LINKEDIN} external>LinkedIn ↗</CTA>
+          <CTA href={cvAsset.url} download="Sandali_CV.pdf">Download CV ↓</CTA>
         </motion.div>
       </div>
     </section>
   );
 }
 
-function CTA({ href, children, primary, external }: { href: string; children: React.ReactNode; primary?: boolean; external?: boolean }) {
+function CTA({ href, children, primary, external, download }: { href: string; children: React.ReactNode; primary?: boolean; external?: boolean; download?: string }) {
   return (
     <motion.a
       whileHover={{ y: -2 }}
       whileTap={{ scale: 0.97 }}
       href={href}
+      download={download}
       target={external ? "_blank" : undefined}
       rel={external ? "noopener noreferrer" : undefined}
       className={`text-mono text-xs uppercase tracking-[0.2em] px-5 py-3 rounded-full border transition ${
