@@ -7,9 +7,9 @@ import introVideoAsset from "@/assets/sandali-intro.mp4.asset.json";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Sandali Khan — Strategy & Business Consultant" },
+      { title: "Sandali — Strategy & Business Consultant" },
       { name: "description", content: "MSc Management @ University of Manchester. Strategy consultant connecting finance, marketing & operations." },
-      { property: "og:title", content: "Sandali Khan — Strategy & Business Consultant" },
+      { property: "og:title", content: "Sandali — Strategy & Business Consultant" },
       { property: "og:description", content: "Multi-disciplinary operator: finance, marketing, consulting & content." },
       { property: "og:type", content: "website" },
       { property: "og:image", content: sandaliAsset.url },
@@ -67,7 +67,7 @@ function Nav() {
   return (
     <header className="fixed top-[3px] inset-x-0 z-50 backdrop-blur-md bg-background/70 border-b border-border">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-        <a href="#top" className="text-mono text-xs tracking-[0.2em] uppercase font-medium">SK / 2026</a>
+        <a href="#top" className="text-mono text-xs tracking-[0.2em] uppercase font-medium">S / 2026</a>
         <nav className="hidden md:flex items-center gap-8 text-xs text-mono uppercase tracking-[0.18em]">
           {links.map((l) => (
             <a key={l.href} href={l.href} className="relative group">
@@ -114,8 +114,6 @@ function Hero() {
           <div className="md:col-span-8 order-2 md:order-1">
             <h1 className="text-display font-normal leading-[0.82] tracking-[-0.04em] text-[clamp(4.5rem,15vw,14rem)]">
               <RevealText text="Sandali" />
-              <br />
-              <RevealText text="Khan." italic accent delay={0.3} />
             </h1>
           </div>
           <motion.div
@@ -127,7 +125,7 @@ function Hero() {
             <motion.div whileHover={{ rotate: 2, scale: 1.02 }} transition={{ type: "spring", stiffness: 200 }} className="relative aspect-[4/5] max-w-[320px] md:max-w-none mx-auto">
               <div className="absolute -inset-3 bg-accent/20 rounded-full blur-2xl" />
               <div className="absolute inset-0 border border-ink rounded-[40%_60%_55%_45%/50%_45%_55%_50%] overflow-hidden">
-                <img src={sandaliAsset.url} alt="Sandali Khan" className="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700" />
+                <img src={sandaliAsset.url} alt="Sandali" className="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700" />
               </div>
               <motion.div
                 animate={{ rotate: 360 }}
@@ -644,7 +642,7 @@ function Contact() {
 
         <div className="mt-20 grid md:grid-cols-2 gap-10 border-t border-paper/20 pt-10">
           <ContactRow label="Email" value="sandalik1801@gmail.com" href={EMAIL} />
-          <ContactRow label="LinkedIn" value="/in/sandalikhan" href={LINKEDIN} />
+          <ContactRow label="LinkedIn" value="Sandali" href={LINKEDIN} />
         </div>
       </div>
     </section>
@@ -665,7 +663,7 @@ function ContactRow({ label, value, href }: { label: string; value: string; href
 function Footer() {
   return (
     <footer className="bg-ink text-paper/60 border-t border-paper/20 px-6 py-8 text-mono text-xs uppercase tracking-[0.2em] flex flex-wrap justify-between gap-4">
-      <span>© 2026 Sandali Khan</span>
+      <span>© 2026 Sandali</span>
       <span>Manchester · United Kingdom</span>
       <span>Designed with intent</span>
     </footer>
