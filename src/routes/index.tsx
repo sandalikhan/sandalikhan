@@ -24,9 +24,9 @@ export const Route = createFileRoute("/")({
   component: Portfolio,
 });
 
-const LINKEDIN = "https://linkedin.com/in/sandalikhan";
+const LINKEDIN = "https://www.linkedin.com/in/sandalik18/";
 const INSTAGRAM = "https://www.instagram.com/the_.pinterest._store?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==";
-const EMAIL = "mailto:sandalik1801@gmail.com";
+const EMAIL = "mailto:sandali.1801@gmail.com";
 
 function Portfolio() {
   return (
@@ -641,7 +641,7 @@ function Contact() {
         </h2>
 
         <div className="mt-20 grid md:grid-cols-2 gap-10 border-t border-paper/20 pt-10">
-          <ContactRow label="Email" value="sandalik1801@gmail.com" href={EMAIL} />
+          <ContactRow label="Email" value="sandali.1801@gmail.com" href={EMAIL} />
           <ContactRow label="LinkedIn" value="Sandali" href={LINKEDIN} />
         </div>
       </div>
